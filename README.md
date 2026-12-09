@@ -5,7 +5,7 @@ Computer Science undergraduate at **IIT Hyderabad** (B.Tech CSE, 2024-2028). I l
 ## Currently
 
 - Contributing to **LLVM**: an X86 backend crash on vector `atomicrmw` ([issue #226002](https://github.com/llvm/llvm-project/issues/226002), [PR #230788](https://github.com/llvm/llvm-project/pull/230788), merged)
-- Compiler construction: DSL front ends and lowering to LLVM/MLIR
+- Looking for full-time SWE roles (Backend, Systems, ML infrastructure), graduating May 2028
 - Research on speculative decoding and draft-model distillation ([write-up on Medium](https://medium.com/p/405d2f0bf53f))
 
 ## Selected work
@@ -13,11 +13,15 @@ Computer Science undergraduate at **IIT Hyderabad** (B.Tech CSE, 2024-2028). I l
 | Project | What it is | Stack |
 |---|---|---|
 | [**LLVM contributions**](https://github.com/llvm/llvm-project/pulls?q=is:pr+author:Rmuk655) | [#230788](https://github.com/llvm/llvm-project/pull/230788): Merged PR: I root-caused and fixed an X86 ISel crash, so vector `atomicrmw` is now expanded to a `cmpxchg` loop, with regression tests with and without `+cx16`. | C++, LLVM |
+| [**DistillSpec research**](https://github.com/Rmuk655/Distill-Spec-Research) | Multi-GPU platform for speculative-decoding research: 500+ tracked experiments, 71 checkpoints, multi-rollout distillation that beat the JSD baseline, and delayed tree branching extended to trained drafts ([write-up](https://medium.com/p/405d2f0bf53f)) | Python, PyTorch, vLLM |
+| [**RISC-V Toolchain & Web Simulator**](https://github.com/Rmuk655/RISC-V-Toolchain-Web-Simulator) ([live demo](https://rmuk655.github.io/RISC-V-Toolchain-Web-Simulator/)) | Assembler, disassembler, debugger, cache simulator and pipeline hazard detector; compiles to WebAssembly for a browser front end | C++17, WASM |
+| [**xv6 Kernel Extensions**](https://github.com/Rmuk655/xv6-Kernel-Extensions) | Syscall-aware MLFQ scheduler, clock page replacement with swap, FCFS/SSTF disk scheduling, RAID 0/1/5-backed swap | C, RISC-V |
+| [**Limit-order-book forecasting**](https://github.com/Rmuk655/Limit-Order-Book-Representation-Learning-and-Short-Horizon-Forecasting) | Team research benchmark on FI-2010: leakage-safe pipeline, TransLOB, DeepLOB, CNN, MLP and order-flow models over 3 seeds with leave-one-stock-out and LOBSTER transfer tests; TransLOB 79.3% macro-F1 at a 10-event horizon | Python, PyTorch |
+| [**Load-balancer lab & Prequal reproduction**](https://github.com/Rmuk655/Prequal-Reproduction) | With a teammate, reproduced Prequal (NSDI 2024) probe-based load balancing in C++, plus a discrete-event simulator sharing routing code with real-process runs: p99 latency 88% below round-robin (196 vs 1,603 ms) and 64% below power-of-two-choices at 130% load | C++, Python, Containernet |
+| [**OptionsMarketSim**](https://github.com/Rmuk655/OptionsMarketSim) | C++ price-time priority matching engine, 129 ns p50; traced slow cancels to cache misses and cut cancel p50 2.5x (277 to 109 ns) | C++ |
+| **NSS IIT Hyderabad volunteer portal** (private repo) | Full-stack site and volunteer-hours portal: 57 pages, 75 REST APIs, 30 PostgreSQL tables, Google OAuth, CSP and an append-only audit log | FastAPI, Next.js, PostgreSQL |
 | [**Tensora**](https://github.com/Rmuk655/TensoraCompiler) | DSL for ML computation graphs with static checking, typed graph IR, optimisation passes and MLIR/LLVM lowering | C++, MLIR |
 | [**OCaml compiler extension**](https://github.com/Rmuk655/miniml-compiler-extension) | Exception handling across lexer, parser, AST, typechecker and runtime | OCaml |
-| [**DistillSpec research**](https://github.com/Rmuk655/Distill-Spec-Research) | Multi-GPU platform for speculative-decoding research: 500+ tracked experiments, 71 checkpoints, multi-rollout distillation that beat the JSD baseline, and delayed tree branching extended to trained drafts ([write-up](https://medium.com/p/405d2f0bf53f)) | Python, PyTorch, vLLM |
-| [**RISC-V Toolchain & Web Simulator**](https://github.com/Rmuk655/RISC-V-Toolchain-Web-Simulator) | Assembler, disassembler, debugger, cache simulator and pipeline hazard detector; compiles to WebAssembly for a browser front end | C++17, WASM |
-| [**xv6 Kernel Extensions**](https://github.com/Rmuk655/xv6-Kernel-Extensions) | Syscall-aware MLFQ scheduler, clock page replacement with swap, FCFS/SSTF disk scheduling, RAID 0/1/5-backed swap | C, RISC-V |
 | [**FPU-assisted integer execution**](https://github.com/Rmuk655/Gem5-FPU-Pipeline-Optimization) | Splitting integer multiply chains across integer and FP units by a throughput model; measured on gem5 (X86 O3) across optimisation levels, IU/FPU latencies and IU counts: about 2x on convolution at -O3 (via compiler vectorisation), no gain on factorial or matmul | C |
 | [**Business entity resolution**](https://github.com/Rmuk655/Amazon-ML-Hackathon) | Record-linkage pipeline for the Amazon ML Challenge: blocking, pruning, a two-pass LightGBM matcher and a fine-tuned cross-encoder stack (0.983 leaderboard) | Python |
 | [**Tune DSL**](https://github.com/Rmuk655/Tune-DSL) | Music DSL compiled to audio with three cross-checked backends (Python, C++, MLIR) | Python, MLIR |
