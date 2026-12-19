@@ -19,11 +19,11 @@ B.Tech Computer Science and Engineering at **IIT Hyderabad** (2024-2028). I work
 
 - [xv6 kernel extensions](https://github.com/Rmuk655/xv6-Kernel-Extensions): syscall-aware MLFQ scheduler, clock page replacement with swap, FCFS/SSTF disk scheduling, RAID 0/1/5-backed swap (C, RISC-V).
 - [Tensora](https://github.com/Rmuk655/TensoraCompiler): DSL and compiler for ML computation graphs (ANTLR front end, typed graph IR, graph passes, MLIR/LLVM lowering); matmul tiling 1.94x-1.99x over untiled, demos checked against PyTorch.
-- [Compiler Construction](https://github.com/Rmuk655/Compiler-Construction): typed Kaleidoscope front end emitting LLVM IR, Flex/Bison Tcl-to-C++ transpiler, Clang AST-matcher tools, SSA/dominator and mem2reg studies; each project has its own test suite.
+- [Compiler Toolchain Projects](https://github.com/Rmuk655/Compiler-Toolchain-Projects): typed Kaleidoscope front end emitting LLVM IR, Flex/Bison Tcl-to-C++ transpiler, Clang AST-matcher tools, SSA/dominator and mem2reg studies; each project has its own test suite.
 - [FPU-assisted integer execution](https://github.com/Rmuk655/Gem5-FPU-Pipeline-Optimization): splitting integer multiply chains across integer and FP units by a throughput model, measured on gem5 (X86 O3); about 2x on convolution at -O3.
 - [Tune DSL](https://github.com/Rmuk655/Tune-DSL): music DSL compiled to audio by three backends (Python, generated C++, generated MLIR/LLVM) checked against each other sample by sample.
 - [OCaml compiler extension](https://github.com/Rmuk655/miniml-compiler-extension) (fork of plzoo's miniml): exception handling across lexer, parser, type checker and runtime.
-- [Computer Networks](https://github.com/Rmuk655/Computer-Networks): dual-stack VyOS static-routing lab and a C++ group messaging system (TCP control, UDP multicast, TLS).
+- [Routing and Messaging Systems](https://github.com/Rmuk655/Routing-and-Messaging-Systems): dual-stack VyOS static-routing testbed and a C++ group messaging system (TCP control, UDP multicast, TLS).
 - NSS IIT Hyderabad volunteer portal (private repo): full-stack site and volunteer-hours portal with 57 pages, 75 REST APIs, 30 PostgreSQL tables, Google OAuth, CSP and an append-only audit log (FastAPI, Next.js, PostgreSQL).
 - [Data Structures](https://github.com/Rmuk655/Data-Structures): AVL, red-black, 2-4 and B-trees fuzz-tested against `std::set` under ASan.
 
